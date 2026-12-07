@@ -137,12 +137,11 @@ function initTypingEffect() {
     if (!typingElement) return;
 
     const roles = [
-        'UI Designer',
+        'Business Analyst',
+        'Data Analyst',
         'UI/UX Designer',
-        'Product Designer',
-        'Web Designer',
-        'Visual Designer',
-        'Interaction Designer',
+        'Frontend Developer',
+        'Product Analyst',
     ];
 
     let roleIndex = 0;

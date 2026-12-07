@@ -430,6 +430,7 @@ img { max-width: 100%; display: block; }
 .soft-skill-card:hover { transform: translate(-4px, -4px); box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.8); }
 .soft-skill-icon { width: 50px; height: 50px; background: var(--gradient-purple); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; color: white; font-size: 1.2rem; }
 .soft-skill-card h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.75rem; color: var(--text-primary); }
+.data-analysis-skills .soft-skill-card h4 { overflow-wrap: anywhere; }
 .soft-skill-bar { height: 6px; background: var(--bg-secondary); border-radius: 3px; overflow: hidden; }
 .soft-skill-fill { height: 100%; background: var(--gradient-purple); border-radius: 3px; width: 0; transition: width 1.5s ease; }
 .soft-skill-card.in-view .soft-skill-fill { width: var(--skill-percent); }
